@@ -23,10 +23,12 @@ Simple Best Bank Connector.
 `var api = new BestBankConnector(user, app);`
 
 
-## Methods
-
-### Balance()
+## Method Balance
 Gets the user's accounts balance.
+
+#### Syntax
+
+`Balance()`
 
 #### Example
 
@@ -36,8 +38,13 @@ Gets the user's accounts balance.
 
 List of user accounts with balance
 
-### Assets()
+## Method Assets
+
 Gets the user's accounts list with it's permissions.
+
+#### Syntax
+
+`Assets()`
 
 #### Example
 
@@ -48,7 +55,11 @@ Gets the user's accounts list with it's permissions.
 List of user accounts with permissions of each one.
 
 
-### Moviments(string accountId)
+## Method Moviments
+
+#### Syntax
+`Moviments(string accountId)`
+
 Gets the moviment of one specific user's account.
 
 #### Parameters
@@ -68,9 +79,14 @@ Gets the moviment of one specific user's account.
 List of Moviments.
 
 
-### Transfer(string accountId, double amount, string creditorIBAN, string creditorName, string creditorMessage, string debitorMessage)
+## Method Transfer
+
+
 
 Starts a tranfer requeriment between one specific user's account to another account. The transfer is only complete after the user type the SMS code sent to him.
+
+#### Syntax
+` Transfer(string accountId, double amount, string creditorIBAN, string creditorName, string creditorMessage, string debitorMessage)`
 
 #### Parameters
 
