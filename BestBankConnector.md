@@ -8,7 +8,7 @@ Connector to the Banco Best API.
 
 | Parameter   | Type        | Description |
 |-------------|-------------|-------------|
-| user | User |Object that contain some data of the application.|
+| user | [User](User) |Object that contain some data of the application.|
 | application | Application |Object that contain some data of the application.|
 
 #### Example
