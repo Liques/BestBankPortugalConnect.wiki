@@ -1,4 +1,4 @@
-# Welcome
+# Best Bank Portugal Connect Documentation
 
 The *Best Bank Portugal Connect* syntax is very simple and easy to learn. It was built to avoid problems to understand its syntax. But as developers we know that documentation is needed. So we made our best efforts to provide it.
 
