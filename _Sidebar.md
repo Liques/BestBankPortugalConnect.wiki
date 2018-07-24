@@ -1,0 +1,9 @@
+Home
+*API Specification*
+* [BestBankConnector](BestBankConnector)
+  * [Balance Method](BestBankConnector#balance)
+  * [Assets Method](BestBankConnector#assets)
+  * [Moviments Method](BestBankConnector#moviments)
+  * [Transfer Method](BestBankConnector#transfer)
+  * [Pay Method](BestBankConnector#pay)
+  * [ConfirmOperation Method](BestBankConnector#confirmoperation)
