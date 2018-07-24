@@ -19,6 +19,6 @@ We have no tutorials yet. But we have a [.NET Core console app example](https://
 * [**User**](User)
 * [**AuthorizationFlow**](AuthorizationFlow)
   * [GetBankLoginUrl Method](AuthorizationFlow#GetBankLoginUrl)
-  * [GetUserAccessToken Method](GetUserAccessToken#assets)
+  * [GetUserAccessToken Method](AuthorizationFlow#GetUserAccessToken)
 
 
