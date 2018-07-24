@@ -16,9 +16,9 @@ Simple Best Bank Connector.
 
 
 
-` var app = new [Application](Application)(appConsumer, appSecret, Environment.Sandbox);`
+` var app = new Application(appConsumer, appSecret, Environment.Sandbox);`
 
-`var user = new [User](User)(accessToken);`
+`var user = new User(accessToken);`
  
 `var api = new BestBankConnector(user, app);`
 
