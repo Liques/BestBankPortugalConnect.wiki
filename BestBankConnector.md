@@ -23,7 +23,7 @@ Simple Best Bank Connector.
 `var api = new BestBankConnector(user, app);`
 
 
-## Method Balance
+##<a name="balance"></a> Method Balance
 Gets the user's accounts balance.
 
 #### Syntax
@@ -38,7 +38,7 @@ Gets the user's accounts balance.
 
 List of user accounts with balance
 
-## Method Assets
+## <a name="assets"></a>Method Assets
 
 Gets the user's accounts list with it's permissions.
 
@@ -55,7 +55,7 @@ Gets the user's accounts list with it's permissions.
 List of user accounts with permissions of each one.
 
 
-## Method Moviments
+## <a name="moviments"></a>Method Moviments
 
 #### Syntax
 `Moviments(string accountId)`
@@ -79,14 +79,14 @@ Gets the moviment of one specific user's account.
 List of Moviments.
 
 
-## Method Transfer
+## <a name="transfer"></a>Method Transfer
 
 
 
 Starts a tranfer requeriment between one specific user's account to another account. The transfer is only complete after the user type the SMS code sent to him.
 
 #### Syntax
-` Transfer(string accountId, double amount, string creditorIBAN, string creditorName, string creditorMessage, string debitorMessage)`
+`OperationRequirement Transfer(string accountId, double amount, string creditorIBAN, string creditorName, string creditorMessage, string debitorMessage)`
 
 #### Parameters
 
@@ -108,3 +108,69 @@ Starts a tranfer requeriment between one specific user's account to another acco
 #### Returns 
 
 Returns a requirement. The transfer is only confirmed after the user type the SMS code sent to him.
+
+
+
+## <a name="pay"></a>Method Pay
+
+
+
+Starts a portuguese payment bill requeriment between one specific user's account to another account. The payment is only complete after the user type the SMS code sent to him.
+
+#### Syntax
+` OperationRequirement Pay(string accountId, double amount, string entity, string reference, string creditorMessage, string debitorMessage)`
+
+#### Parameters
+
+
+| Parameter   | Type        | Description |
+|-------------|-------------|-------------|
+| accountId| string|Internal User's Banco Best Account ID|
+| amount| double|Money amount|
+| entity| string|Entity number of the bill|
+| reference| string|Reference number of the bill|
+| creditorMessage| string|A message for who is receiving the transfer|
+| debitorMessage| string|A message for who is sending the transfer|
+
+
+#### Example
+
+`var withdrawRequirement = api.Pay("0-G4ECC", 66, "5478", "123668755", "Creditor Message", "Debitor Message");`
+
+#### Returns 
+
+Returns a requirement. The payment is only confirmed after the user type the SMS code sent to him.
+
+
+
+## <a name="confirmoperation"></a>Method ConfirmOperation
+
+
+
+It confirms and completes a tranfer or a payment.
+
+#### Syntax
+` bool ConfirmOperation(string accountId, string smsCode, string paymentCode)`
+
+#### Parameters
+
+
+| Parameter   | Type        | Description |
+|-------------|-------------|-------------|
+| accountId| string|Internal User's Banco Best Account ID|
+| smsCode| double|SMS Code sent to the user. In Sandbox, the only value is '1234'.|
+| paymentCode| string|Payment Code sent previously when the transfer requirement or the payment requirement is complete.|
+
+
+#### Example
+
+`var withdrawRequirement = api.Pay("0-G4ECC", 66, "5478", "123668755", "Creditor Message", "Debitor Message");`
+
+`var smsCode = Console.ReadLine(); // Wait the user answer the code sent via SMS. In sandbox environment the only value is "1234".`
+
+`var isPaid = api.ConfirmOperation("0-G4ECC", smsCode, withdrawRequirement.PaymentCode);`
+
+
+#### Returns 
+
+Confirms is the tranfer or payment was completed.
