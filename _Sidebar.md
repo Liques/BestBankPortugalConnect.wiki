@@ -13,4 +13,4 @@
 * [**User**](User)
 * [**AuthorizationFlow**](AuthorizationFlow)
   * [GetBankLoginUrl Method](AuthorizationFlow#GetBankLoginUrl)
-  * [GetUserAccessToken Method](GetUserAccessToken#assets)
+  * [GetUserAccessToken Method](AuthorizationFlow#GetUserAccessToken)
