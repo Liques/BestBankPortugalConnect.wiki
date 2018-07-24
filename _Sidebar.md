@@ -1,6 +1,8 @@
-Home
-*API Specification*
-* [BestBankConnector](BestBankConnector)
+[**Home**](Home)
+
+**API Documentation**
+
+* [**BestBankConnector**](BestBankConnector)
   * [Balance Method](BestBankConnector#balance)
   * [Assets Method](BestBankConnector#assets)
   * [Moviments Method](BestBankConnector#moviments)
