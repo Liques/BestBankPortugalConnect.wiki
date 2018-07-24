@@ -1,6 +1,6 @@
 [**Home**](Home)
 
-**API Documentation**
+**API Documentation:**
 
 * [**BestBankConnector**](BestBankConnector)
   * [Balance Method](BestBankConnector#balance)
@@ -9,3 +9,5 @@
   * [Transfer Method](BestBankConnector#transfer)
   * [Pay Method](BestBankConnector#pay)
   * [ConfirmOperation Method](BestBankConnector#confirmoperation)
+* [**Application**](Application)
+* [**User**](User)
