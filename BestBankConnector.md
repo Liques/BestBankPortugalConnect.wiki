@@ -9,16 +9,16 @@ Connector to the Banco Best API.
 | Parameter   | Type        | Description |
 |-------------|-------------|-------------|
 | user | [User](User) |Object that contain some data of the application.|
-| application | Application |Object that contain some data of the application.|
+| application | [Application](Application) |Object that contain some data of the application.|
 
 #### Example
 Simple Best Bank Connector.
 
 
 
-` var app = new Application(appConsumer, appSecret, Environment.Sandbox);`
+` var app = new [Application](Application)(appConsumer, appSecret, Environment.Sandbox);`
 
-`var user = new User(accessToken);`
+`var user = new [User](User)(accessToken);`
  
 `var api = new BestBankConnector(user, app);`
 
