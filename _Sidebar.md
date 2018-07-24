@@ -11,3 +11,6 @@
   * [ConfirmOperation Method](BestBankConnector#confirmoperation)
 * [**Application**](Application)
 * [**User**](User)
+* [**AuthorizationFlow**](AuthorizationFlow)
+  * [GetBankLoginUrl Method](AuthorizationFlow#GetBankLoginUrl)
+  * [GetUserAccessToken Method](GetUserAccessToken#assets)
